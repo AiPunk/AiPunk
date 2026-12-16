@@ -1,95 +1,45 @@
-# 👋 Hi, I’m Johannes Forster (@AiPunk)
+### Hi, I'm Johannes Forster
 
-I’m an experienced **AI Developer & Data Scientist**, passionate about bridging **machine learning**, **data engineering**, and **intelligent automation** — from enterprise-scale pipelines to creative AI projects.
-Welcome to my private Github account. Here, I share projects outside of my professional and enterprise Github accounts.
+**Independent AI consultant and engineer** based near Munich, working with
+insurers, banks, pharma and healthcare across Germany, Austria and Switzerland.
 
-I’ve worked with global companies like **IBM** and **KPMG**, as well as the startup **Apheris**, specializing in:
-- Applied **Machine Learning & MLOps**
-- **Federated Learning** & Data Privacy
-- **Generative AI** (Video, Music, and Text)
-- **Data Factory / ETL Design**
-- **Edge AI & Home Automation**
+My theme is **AI without data leaving the house**: machine learning and
+language models for case, text and document processes in regulated
+industries, built so that sensitive data stays where it belongs.
 
----
+I have worked with AI in regulated industries since 2014: as one of IBM's
+early cognitive computing consultants (Watson projects in insurance),
+as Lead Data Scientist for Financial Services at KPMG Switzerland, and as
+Director of AI Solution Architecture at Apheris, leading federated learning
+projects with pharmaceutical companies and hospital networks.
 
-## 🧠 Featured Projects
+**What I work on**
 
-| Repository                                                                                              | Description                                                                                                                                                                                 |
-| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [**alpine-data/ubs--regulatory-compliance**](https://github.com/alpine-data/ubs--regulatory-compliance) | A framework designed to assist financial institutions in navigating and adhering to regulatory compliance requirements. It provides tools and templates to streamline compliance processes. |
-| [**alpine-data/data-vault-cli**](https://github.com/alpine-data/data-vault-cli)                         | A command-line interface tool that facilitates the implementation and management of Data Vault 2.0 methodologies, enhancing data warehousing practices.                                     |
-| [**AiBlues/maquette**](https://github.com/AiBlues/maquette)                                             | A machine learning platform developed by a team with insights from IBM, offering tools and frameworks for scalable ML lifecycle management and deployment.                                  |
-| [**AiPunk/brewery-dwh-data-factory**](https://github.com/AiPunk/brewery-dwh-data-factory)               | A proof-of-concept project demonstrating the orchestration of data ingestion, transformation, and loading processes in a data warehouse, using a microbrewery example.                      |
+- **Document and text AI** for claims, underwriting and medical files: extraction, summarisation, evidence you can trace back to the source
+- **Federated and privacy-preserving ML**: training models across sites without pooling raw data
+- **AI governance**: Trusted AI frameworks, EU AI Act readiness, documentation that auditors can work with
+- **Data architecture and MLOps**: Data Mesh, Data Vault 2.0, Spark, Kubernetes on Azure, AWS and Google Cloud
 
----
+**Selected repositories**
 
-## 🏢 Organizations I Contribute To
+| Repository | What it shows |
+|---|---|
+| [pseudonymize-de](https://github.com/AiPunk/pseudonymize-de) | Reversible pseudonymisation of German letters and case files before they reach an external LLM. Checksums, consistent placeholders, measured recall. |
+| [ai-act-docs](https://github.com/AiPunk/ai-act-docs) | EU AI Act pre-classification and Annex IV documentation drafts from a YAML file, ready for CI. |
+| [federated-learning-demo](https://github.com/AiPunk/federated-learning-demo) | Five simulated hospitals train one model without sharing patient data. FedAvg, FedProx and noisy updates in plain NumPy. |
+| [vaultgen](https://github.com/AiPunk/vaultgen) | Data Vault 2.0 hubs, links, satellites and load SQL from a small YAML model, runnable on DuckDB. |
+| [alpine-data/maquette-hub](https://github.com/alpine-data/maquette-hub) | Open-source data science and ML platform I co-designed, including its data science interface and CLI. |
+| [alpine-data/pyspark-playground](https://github.com/alpine-data/pyspark-playground) | PySpark experiments for automated Data Vault transformations. |
 
-### [🔷 Alpine Data](https://github.com/alpine-data)
-*Exploring AI-accelerated data engineering at scale.*
+**Selected publications**
 
-Projects under **Alpine Data** focus on:
-- Cloud-native **data pipelines** and **governance automation**
-- **MLOps** infrastructure and CI/CD for model delivery
-- Collaborative data science tools for enterprises
+- Forster, Entrup: *A Cognitive Computing Approach for Classification of Complaints in the Insurance Industry*, IOP Conference Series, 2017
+- Häusl, Forster, Auch: *An Evaluation Concept for Named Entity Recognition and Keyword APIs in Social Media Analysis*, IWEMB, 2018
+- Keller, Forster et al.: *A German Corpus on Topic Classification and Success of Social Media Posts from Facebook*, FRUCT, 2019
 
-Example:  
-- `alpine-data-ops-template` — modular foundation for scalable analytics environments.
+**Contact**
 
----
+[johannesforster.com](https://johannesforster.com) ·
+[LinkedIn](https://www.linkedin.com/in/johannesforsterai/)
 
-### [🎯 AiBlues](https://github.com/AiBlues)
-*A Machine Learning platform built with insights from IBM (“Big Blue”).*
-
-**AiBlues** provides tools and frameworks for:
-- **ML lifecycle management** and experimentation
-- Scalable **model deployment and monitoring**
-- Collaborative AI platform design and governance
-
-Example projects:
-- `ml-platform-core` — core ML workflow templates and APIs.  
-- `data-prep-pipelines` — automated data ingestion, cleaning, and feature engineering.
-
----
-
-### [🏠 G.A.R.V.I.S](https://github.com/G-A-R-V-I-S)
-*An open-source, conversational home assistant project.*
-
-GARVIS (“**German And Rather Very Intelligent System**”) is my ongoing side project to build a **chat-driven home assistant** for **Raspberry Pi** and **Home Assistant**.
-
-Goals:
-- Local LLM-based conversation and automation
-- Voice interaction with Whisper and TTS
-- Integration with smart devices via MQTT and REST APIs
-
-Example:
-- [`raspberrypi-home-chatbot`](https://github.com/AiPunk/raspberrypi-home-chatbot) — lightweight FastAPI chatbot controlling devices.
-
----
-
-## 🧩 My Technical Stack
-- **Languages:** Python, SQL, Bash, JavaScript, JAVA
-- **Frameworks:** PyTorch, FastAPI, MLflow, Scikit-Learn, HuggingFace Transformers, Nvidia Flare, Flower
-- **Data Tools:** Spark, Airflow, Azure Data Factory, Databricks, MLFlow  
-- **Ops:** Docker, GitHub Actions, Terraform, Kubernetes  
-- **Creative AI:** Diffusers, Riffusion, MusicGen, Stable Video Diffusion  
-
----
-
-## 🎯 Current Focus
-- 🧬 Building modular, privacy-first AI systems  
-- 🎬 Researching AI Video & Music Generation  
-- 🏡 Developing an intelligent, voice-controlled home system (GARVIS)  
-- ☁️ Advancing open-source MLOps automation templates  
-
----
-
-## 🤝 Let’s Connect
-🌍 [GitHub Profile](https://github.com/AiPunk)  
-💼 [LinkedIn](https://www.linkedin.com/in/johannesforsterai/)
-💬 Feel free to reach out for collaborations on AI, MLOps, or creative automation projects.
-
----
-
-> “From data to decisions, from ideas to automation — one model at a time.”  
-— *Johannes Forster (AiPunk)*  
+<sub>Projekte in Deutsch oder Englisch, vor Ort in DACH oder remote.</sub>
