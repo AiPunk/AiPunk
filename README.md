@@ -24,6 +24,8 @@ projects with pharmaceutical companies and hospital networks.
 
 | Repository | What it shows |
 |---|---|
+| [**federated-mesh**](https://github.com/AiPunk/federated-mesh) | Three legally separate insurers of one group publish data products and train one fraud model without sharing a row. Combines all repositories below. [Live catalog](https://aipunk.github.io/federated-mesh/) |
+| [data-contracts-lite](https://github.com/AiPunk/data-contracts-lite) | Data contracts for data mesh products: policy checks, validation on DuckDB, breaking-change diff, static catalog. |
 | [pseudonymize-de](https://github.com/AiPunk/pseudonymize-de) | Reversible pseudonymisation of German letters and case files before they reach an external LLM. Checksums, consistent placeholders, measured recall. |
 | [ai-act-docs](https://github.com/AiPunk/ai-act-docs) | EU AI Act pre-classification and Annex IV documentation drafts from a YAML file, ready for CI. |
 | [federated-learning-demo](https://github.com/AiPunk/federated-learning-demo) | Five simulated hospitals train one model without sharing patient data. FedAvg, FedProx and noisy updates in plain NumPy. |
